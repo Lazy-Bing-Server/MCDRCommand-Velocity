@@ -1,7 +1,7 @@
 # MCDRCommand-Velocity
 Make velocity more compatible with MCDReforged
 
-Splitted from [lls-manager(LBS fork)](https://github.com/Lazy-Bing-Server/lls-manager)
+Split from [lls-manager(LBS fork)](https://github.com/Lazy-Bing-Server/lls-manager)
 
 MCDR command suggestion compatible with [Minecraft Command Register](https://github.com/AnzhiZhang/MCDReforgedPlugins/tree/master/minecraft_command_register)
 
